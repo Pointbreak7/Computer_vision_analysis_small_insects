@@ -1,0 +1,8 @@
+
+path: C:/Users/Haryksh Upadhyay/OneDrive/Desktop/Computer vision/Small Object dataset/dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: object
